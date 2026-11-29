@@ -83,6 +83,10 @@ textarea { resize: vertical; }
 .pane textarea { min-height: 420px; font-family: ui-monospace, 'Cascadia Code', Consolas, monospace; font-size: 0.92rem; line-height: 1.6; }
 #preview { min-height: 420px; max-height: 620px; overflow: auto; background: var(--bg); border: 1px solid var(--line-2); border-radius: 12px; padding: 18px 20px; font-size: 0.98rem; }
 
+.yt-ph { display: block; position: relative; }
+.yt-ph img { width: 100%; height: 100%; object-fit: cover; border: 0; border-radius: 0; opacity: 0.6; }
+.yt-ph span { position: absolute; left: 12px; right: 12px; bottom: 12px; font-size: 0.85rem; font-weight: 700; color: #fff; text-shadow: 0 1px 8px #000; }
+
 @media (max-width: 960px) {
     .admin-grid { grid-template-columns: 1fr; }
     .posts-panel { position: static; max-height: none; }

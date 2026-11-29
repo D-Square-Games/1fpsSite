@@ -150,13 +150,29 @@
     };
 
     function renderPreview() {
-        $('#preview').innerHTML = MD.render($('#body').value, {
+        const box = $('#preview');
+        box.innerHTML = MD.render($('#body').value, {
             img: (u) => {
                 const key = 'news/' + u;
                 if (state.pending[key]) return 'data:image/jpeg;base64,' + state.pending[key];
                 return /^img\//.test(u) ? 'news/' + u : u;
             }
         });
+        // YouTube refuses to play inside pages opened straight from a file (error 153).
+        // The published post is fine, so show a thumbnail placeholder in that case.
+        if (location.protocol === 'file:') {
+            box.querySelectorAll('.md-embed iframe').forEach((f) => {
+                const m = f.src.match(/embed\/([\w-]{11})/);
+                if (!m) return;
+                const a = document.createElement('a');
+                a.href = 'https://youtu.be/' + m[1];
+                a.target = '_blank';
+                a.rel = 'noopener';
+                a.className = 'md-embed yt-ph';
+                a.innerHTML = '<img alt="" src="https://i.ytimg.com/vi/' + m[1] + '/hqdefault.jpg"><span>▶ Video preview plays on the live site. Open it on YouTube</span>';
+                f.closest('.md-embed').replaceWith(a);
+            });
+        }
     }
 
     function renderList() {
