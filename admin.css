@@ -44,7 +44,9 @@ textarea { resize: vertical; }
 .grow { flex: 2 1 280px; display: flex; flex-direction: column; gap: 12px; }
 
 .actions { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
-.status { font-size: 0.9rem; font-weight: 600; color: var(--dim); }
+.status { font-size: 0.9rem; font-weight: 600; color: var(--dim); display: inline; padding: 0; border: 0; background: none; border-radius: 0; text-transform: none; letter-spacing: 0; white-space: normal; }
+.status::before { content: none; }
+.status:empty { display: none; }
 .status.ok { color: var(--green); }
 .status.err { color: #f87171; }
 .status a { color: var(--accent); text-decoration: underline; }
