@@ -5,14 +5,40 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>1FPS Games | Indie Game Studio</title>
     <meta name="description" content="1FPS Games is an indie game studio with four games: Dome 3.0, Fast Food Wars, Black Ballz, and NEPA Wahala. Four worlds, one tiny studio with big ideas." />
+    <link rel="canonical" href="https://d-square-games.github.io/1fpsSite/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="1FPS Games" />
+    <meta property="og:title" content="1FPS Games | Indie Game Studio" />
+    <meta property="og:description" content="1FPS Games is an indie game studio with four games: Dome 3.0, Fast Food Wars, Black Ballz, and NEPA Wahala. Four worlds, one tiny studio with big ideas." />
+    <meta property="og:url" content="https://d-square-games.github.io/1fpsSite/" />
+    <meta property="og:image" content="https://d-square-games.github.io/1fpsSite/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@1FpsGames0" />
+    <meta name="twitter:title" content="1FPS Games | Indie Game Studio" />
+    <meta name="twitter:description" content="1FPS Games is an indie game studio with four games: Dome 3.0, Fast Food Wars, Black Ballz, and NEPA Wahala. Four worlds, one tiny studio with big ideas." />
+    <meta name="twitter:image" content="https://d-square-games.github.io/1fpsSite/og-image.jpg" />
+    <meta name="theme-color" content="#0b0d10" />
     <link rel="icon" type="image/png" href="favicon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800;14..32,900&display=swap" rel="stylesheet" />
+    <link rel="preconnect" href="https://www.youtube.com" />
+    <link rel="preconnect" href="https://i.ytimg.com" />
     <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="playful.css" />
+    <link rel="stylesheet" href="fx.css" />
+    <link rel="stylesheet" href="store.css" />
+    <link rel="stylesheet" href="ui.css" />
+    <script>document.documentElement.classList.add("splash")</script>
 </head>
 <body class="home">
+    <div class="splash-overlay" aria-hidden="true">
+        <span class="brand-mark">1</span>
+        <span class="splash-word">1FPS <i>Games</i></span>
+    </div>
+
 
     <!-- ===== NAV ===== -->
     <header class="site-header">
@@ -22,7 +48,7 @@
                 <span>1FPS <span class="brand-dim">Games</span></span>
             </a>
             <div class="nav-links">
-                <a class="nav-link" href="#games">Games</a>
+                <div class="nav-drop"><a class="nav-link" href="#games">Games <span class="caret" aria-hidden="true">▾</span></a><div class="drop-menu"><a href="nepa-wahala.html" style="--c:#fb923c"><i></i>NEPA Wahala</a><a href="dome.html" style="--c:#22d3ee"><i></i>Dome 3.0</a><a href="fast-food-wars.html" style="--c:#fb7185"><i></i>Fast Food Wars</a><a href="black-ballz.html" style="--c:#a78bfa"><i></i>Black Ballz</a><a class="drop-all" href="#games">See all games →</a></div></div><a class="nav-link nav-watch" href="#watch">Watch</a><a class="nav-link nav-watch nav-devlogs" href="#devlogs">Devlogs</a>
                 <a class="nav-link" href="#studio">Studio</a>
                 <a class="nav-link" href="mailto:dsquaregames0@gmail.com">Contact</a>
                 <a class="btn btn-ghost btn-sm" href="https://play.google.com/store/apps/dev?id=5978014561218799099" target="_blank" rel="noopener">Google Play</a>
@@ -31,32 +57,31 @@
     </header>
 
     <!-- ===== HERO ===== -->
-    <section class="hero">
-        <div class="container hero-grid">
-            <div>
+    <section class="hero" data-bg-trailers="ZiWMfXYbk38,28WbuoMh-0k,Bq3saqY6ze4">
+        <div class="container hero-store">
+            <div class="hero-main">
                 <span class="kicker">Indie game studio</span>
                 <h1>1FPS <span class="accent">Games</span></h1>
                 <p class="lede">
-                    We build games that surprise and delight: <strong>four titles, four worlds</strong>,
-                    one tiny studio with big ideas.
+                    We make fun games we want to play, and our <strong>goal is to shock the world</strong> with them. Muhahahahaha 😅
                 </p>
+                <div class="hero-stats">
+                    <div><b>4</b><span>Games</span></div>
+                    <i></i>
+                    <div><b>1</b><span>Tiny studio</span></div>
+                </div>
                 <div class="hero-actions">
                     <a href="#games" class="btn btn-primary btn-lg">View our games</a>
                     <a href="https://play.google.com/store/apps/dev?id=5978014561218799099" target="_blank" rel="noopener" class="btn btn-ghost btn-lg">Google Play</a>
                 </div>
             </div>
-
-            <div class="hero-art">
-                <a class="poster" href="fast-food-wars.html">
-                    <img src="https://play-lh.googleusercontent.com/sE0UJAMuiENo0U4VsJIFgFgNDq8zUzVj5loF8V1zToACH_VHuvGX9KH2VzwXmLGCQTAPgLp0yP_f92757Vk2bw=w2560-h1440-rw" alt="Fast Food Wars artwork" loading="eager" />
-                    <span class="status status-demo">Demo</span>
-                    <figcaption><span class="poster-title">Fast Food Wars</span></figcaption>
+            <div class="hero-side">
+                <a class="now-playing" data-now-playing href="#games" hidden>
+                    <span class="np-dot"></span><span>Now playing: <b data-now-name>Trailer</b></span>
                 </a>
-                <a class="poster" href="dome.html">
-                    <img src="https://play-lh.googleusercontent.com/Hs4qo_8n5eq3QGnIeWMQlFnIlZZpNxOPW6JekaBkRJ8gNXaFBoIoB8lEfd5Da6c6Tf27FTaLjCc8VZmk9-rM1A=w2560-h1440-rw" alt="Dome 3.0 artwork" loading="eager" />
-                    <span class="status status-live">Available</span>
-                    <figcaption><span class="poster-title">Dome 3.0</span></figcaption>
-                </a>
+                <button class="sound-btn" type="button" data-sound aria-pressed="false" hidden>
+                    <span class="sound-ico" aria-hidden="true"></span><span data-sound-text>Sound off</span>
+                </button>
             </div>
         </div>
     </section>
@@ -82,9 +107,10 @@
 
             <div class="games-grid">
 
-                <article class="game-card reveal" style="--c:#fb923c">
+                <article class="game-card reveal" data-trailer="ZiWMfXYbk38" style="--c:#fb923c">
                     <a class="game-art" href="nepa-wahala.html" aria-label="Open NEPA Wahala page">
-                        <img src="nepa-wahala/og.jpg" alt="NEPA Wahala artwork" loading="lazy" />
+                        <img src="nepa-wahala/og.jpg" alt="NEPA Wahala artwork" loading="lazy" decoding="async" />
+                        <span class="play-hint">▶ Hover for trailer</span>
                         <span class="status status-live">Play free</span>
                     </a>
                     <div class="game-body">
@@ -101,9 +127,10 @@
                     </div>
                 </article>
 
-                <article class="game-card reveal" style="--c:#22d3ee">
+                <article class="game-card reveal" data-shots="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5214460/b23690593e5a74bddf14a68b8dc3c4730d2765a7/ss_b23690593e5a74bddf14a68b8dc3c4730d2765a7.1920x1080.jpg?t=1789052200|https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5214460/176b11980049b4bc2a42be12179daaa295e7162e/ss_176b11980049b4bc2a42be12179daaa295e7162e.1920x1080.jpg?t=1789052200|https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5214460/9b533c7e3554508c356d58a5a6f0e8d7a52ee3d8/ss_9b533c7e3554508c356d58a5a6f0e8d7a52ee3d8.1920x1080.jpg?t=1789052200" data-trailer="28WbuoMh-0k" style="--c:#22d3ee">
                     <a class="game-art" href="dome.html" aria-label="Open Dome 3.0 page">
-                        <img src="https://play-lh.googleusercontent.com/Hs4qo_8n5eq3QGnIeWMQlFnIlZZpNxOPW6JekaBkRJ8gNXaFBoIoB8lEfd5Da6c6Tf27FTaLjCc8VZmk9-rM1A=w2560-h1440-rw" alt="Dome 3.0 artwork" loading="lazy" />
+                        <img src="https://play-lh.googleusercontent.com/Hs4qo_8n5eq3QGnIeWMQlFnIlZZpNxOPW6JekaBkRJ8gNXaFBoIoB8lEfd5Da6c6Tf27FTaLjCc8VZmk9-rM1A=w960-h540-rw" alt="Dome 3.0 artwork" loading="lazy" decoding="async" />
+                        <span class="play-hint">▶ Hover for trailer</span>
                         <span class="status status-live">Available</span>
                     </a>
                     <div class="game-body">
@@ -120,9 +147,10 @@
                     </div>
                 </article>
 
-                <article class="game-card reveal" style="--c:#fb7185">
+                <article class="game-card reveal" data-shots="https://play-lh.googleusercontent.com/sE0UJAMuiENo0U4VsJIFgFgNDq8zUzVj5loF8V1zToACH_VHuvGX9KH2VzwXmLGCQTAPgLp0yP_f92757Vk2bw=w960-h540-rw|https://play-lh.googleusercontent.com/_iHJIjIrjtfEhPn2KGOLKWU6pXfT9Y1OkTu14nZn2ZuKVRwJz_AbvB-GreAhlXxLtuZfOUn6UlhdSwbKP7H2=w960-h540-rw|https://play-lh.googleusercontent.com/UFQwf-MN1UXOmF05-E6Ly-fR_8wGnfJDqqDFyh0k0WsCrnfMD0a6XPAzzqM9hBjQhVXadGVDxzucWKih0hSn2g=w960-h540-rw" data-trailer="Bq3saqY6ze4" style="--c:#fb7185">
                     <a class="game-art" href="fast-food-wars.html" aria-label="Open Fast Food Wars page">
-                        <img src="https://play-lh.googleusercontent.com/sE0UJAMuiENo0U4VsJIFgFgNDq8zUzVj5loF8V1zToACH_VHuvGX9KH2VzwXmLGCQTAPgLp0yP_f92757Vk2bw=w2560-h1440-rw" alt="Fast Food Wars artwork" loading="lazy" />
+                        <img src="https://play-lh.googleusercontent.com/sE0UJAMuiENo0U4VsJIFgFgNDq8zUzVj5loF8V1zToACH_VHuvGX9KH2VzwXmLGCQTAPgLp0yP_f92757Vk2bw=w960-h540-rw" alt="Fast Food Wars artwork" loading="lazy" decoding="async" />
+                        <span class="play-hint">▶ Hover for trailer</span>
                         <span class="status status-demo">Demo</span>
                     </a>
                     <div class="game-body">
@@ -139,9 +167,10 @@
                     </div>
                 </article>
 
-                <article class="game-card reveal" style="--c:#a78bfa">
+                <article class="game-card reveal" data-shots="https://play-lh.googleusercontent.com/OyClKWVtyPOiO0hYVfM76dNzbMozua8fFEUPiEg4Z4ZxYgqRnT93haM8tOFcZLT7q6cBgE1XhkwMc5qQPL3uqA=w960-h540-rw|https://play-lh.googleusercontent.com/lFc4f-xydNNICZJhSH2kZSEEl821LP0b1F5_9XeNze1vfHYQj4tlTbBzp5A4XVw_d97s4ehnZUJDlf5fetm8AQ=w960-h540-rw|https://play-lh.googleusercontent.com/QP9L7s_VzWaVBdxAHklePJasHX6oSVU-AXl0LgVOF_2V_WOPk0MUlA8xfrs9g4e0HBfuQ-sikEfa4BJWZBFZ=w960-h540-rw" data-trailer="yVCKELmYBIY" style="--c:#a78bfa">
                     <a class="game-art" href="black-ballz.html" aria-label="Open Black Ballz page">
-                        <img src="bb-icon.png" alt="Black Ballz artwork" loading="lazy" />
+                        <img src="bb-icon.png" alt="Black Ballz artwork" loading="lazy" decoding="async" />
+                        <span class="play-hint">▶ Hover for trailer</span>
                         <span class="status status-live">Available</span>
                     </a>
                     <div class="game-body">
@@ -162,6 +191,50 @@
         </div>
     </section>
 
+    <!-- ===== WATCH ===== -->
+    <section class="section watch" id="watch">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="kicker">Watch</span>
+                <h2 class="section-title">Trailers</h2>
+                <p class="section-sub">Press play on any of them. They open right here, no tab-hopping.</p>
+            </div>
+            <div class="watch-grid">
+                <button class="watch-card reveal" type="button" data-yt="ZiWMfXYbk38" style="--c:#fb923c" aria-label="Play the NEPA Wahala trailer">
+                    <span class="wc-thumb"><img src="https://i.ytimg.com/vi/ZiWMfXYbk38/hqdefault.jpg" alt="" loading="lazy" decoding="async" /><span class="wc-play" aria-hidden="true">▶</span></span>
+                    <span class="wc-meta"><b>NEPA Wahala</b><small>Official trailer</small></span>
+                </button>
+                <button class="watch-card reveal" type="button" data-yt="28WbuoMh-0k" style="--c:#22d3ee" aria-label="Play the Dome 3.0 trailer">
+                    <span class="wc-thumb"><img src="https://i.ytimg.com/vi/28WbuoMh-0k/hqdefault.jpg" alt="" loading="lazy" decoding="async" /><span class="wc-play" aria-hidden="true">▶</span></span>
+                    <span class="wc-meta"><b>Dome 3.0</b><small>Official trailer</small></span>
+                </button>
+                <button class="watch-card reveal" type="button" data-yt="Bq3saqY6ze4" style="--c:#fb7185" aria-label="Play the Fast Food Wars trailer">
+                    <span class="wc-thumb"><img src="https://i.ytimg.com/vi/Bq3saqY6ze4/hqdefault.jpg" alt="" loading="lazy" decoding="async" /><span class="wc-play" aria-hidden="true">▶</span></span>
+                    <span class="wc-meta"><b>Fast Food Wars</b><small>Official trailer</small></span>
+                </button>
+                <button class="watch-card reveal" type="button" data-yt="yVCKELmYBIY" style="--c:#a78bfa" aria-label="Play the Black Ballz trailer">
+                    <span class="wc-thumb"><img src="https://i.ytimg.com/vi/yVCKELmYBIY/hqdefault.jpg" alt="" loading="lazy" decoding="async" /><span class="wc-play" aria-hidden="true">▶</span></span>
+                    <span class="wc-meta"><b>Black Ballz</b><small>Official trailer</small></span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== DEVLOGS ===== -->
+    <section class="section devlogs" id="devlogs">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="kicker">Devlogs</span>
+                <h2 class="section-title">Latest from the studio</h2>
+                <p class="section-sub">Behind the scenes of making our games, straight from the Fast Food Wars devlog playlist.</p>
+            </div>
+            <div class="devlog-row" data-devlogs>
+                <noscript><a class="btn btn-ghost" href="https://www.youtube.com/playlist?list=PLYpilj3vQM1YAXsygcRMijVJ3e9DSpC7a" target="_blank" rel="noopener">Open the devlog playlist</a></noscript>
+            </div>
+            <div class="devlog-more reveal"><a class="btn btn-ghost" href="https://www.youtube.com/playlist?list=PLYpilj3vQM1YAXsygcRMijVJ3e9DSpC7a" target="_blank" rel="noopener">Watch the full devlog playlist →</a></div>
+        </div>
+    </section>
+
     <!-- ===== STUDIO ===== -->
     <section class="section studio-section" id="studio">
         <div class="container studio-grid">
@@ -179,11 +252,23 @@
             </div>
 
             <ul class="social-list reveal" aria-label="Find us online">
-                <li><a href="https://x.com/nobledestus0" target="_blank" rel="noopener">X (Twitter) <span class="dim">@nobledestus0</span> <span class="go">↗</span></a></li>
-                <li><a href="https://www.youtube.com/@DSquareGames-f5x" target="_blank" rel="noopener">YouTube <span class="dim">@DSquareGames-f5x</span> <span class="go">↗</span></a></li>
-                <li><a href="https://discord.gg/82nvSSJtq" target="_blank" rel="noopener">Discord <span class="dim">Community server</span> <span class="go">↗</span></a></li>
+                <li><a href="https://x.com/1FpsGames0" target="_blank" rel="noopener">X (Twitter) <span class="dim">@1FpsGames0</span> <span class="go">↗</span></a></li>
+                <li><a href="https://www.youtube.com/@1fpsgames0" target="_blank" rel="noopener">YouTube <span class="dim">@1fpsgames0</span> <span class="go">↗</span></a></li>
+                <li><a href="https://discord.gg/WssYAMDsBj" target="_blank" rel="noopener">Discord <span class="dim">Community server</span> <span class="go">↗</span></a></li>
                 <li><a href="mailto:dsquaregames0@gmail.com">Email <span class="dim">dsquaregames0@gmail.com</span> <span class="go">↗</span></a></li>
             </ul>
+        </div>
+    </section>
+
+    <!-- ===== DISCORD ===== -->
+    <section class="discord-band">
+        <div class="container discord-inner reveal">
+            <div>
+                <span class="kicker">Community</span>
+                <h2>Join the Discord</h2>
+                <p>Hang out with the devs, share feedback and get the first look at what we're building. <span class="dc-count" data-discord-count hidden></span></p>
+            </div>
+            <a class="btn btn-primary btn-lg" href="https://discord.gg/WssYAMDsBj" target="_blank" rel="noopener">Join the server</a>
         </div>
     </section>
 
@@ -192,14 +277,19 @@
         <div class="footer-inner">
             <p class="copy">© 2026 <a href="index.html">1FPS Games</a> · built with caffeine and chaos.</p>
             <div class="footer-socials">
-                <a href="https://x.com/nobledestus0" target="_blank" rel="noopener">X</a>
-                <a href="https://www.youtube.com/@DSquareGames-f5x" target="_blank" rel="noopener">YouTube</a>
-                <a href="https://discord.gg/82nvSSJtq" target="_blank" rel="noopener">Discord</a>
+                <a href="https://x.com/1FpsGames0" target="_blank" rel="noopener">X</a>
+                <a href="https://www.youtube.com/@1fpsgames0" target="_blank" rel="noopener">YouTube</a>
+                <a href="https://discord.gg/WssYAMDsBj" target="_blank" rel="noopener">Discord</a>
                 <a href="mailto:dsquaregames0@gmail.com">Email</a>
             </div>
         </div>
     </footer>
 
+    <div class="video-modal" id="videoModal" hidden>
+        <button class="vm-close" type="button" aria-label="Close video">&times;</button>
+        <div class="vm-frame"></div>
+    </div>
     <script src="script.js"></script>
+    <script src="fx.js" defer></script>
 </body>
 </html>

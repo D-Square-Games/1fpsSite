@@ -37,7 +37,12 @@
 // ----- SCROLL REVEAL + HEADER SHADOW -----
 (function () {
     const header = document.querySelector('.site-header');
-    const onScroll = () => header && header.classList.toggle('scrolled', window.scrollY > 8);
+    const onScroll = () => {
+        if (!header) return;
+        const away = window.scrollY > 8;
+        header.classList.toggle('scrolled', away);
+        header.classList.toggle('at-top', !away);
+    };
     onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
 

@@ -5,12 +5,30 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Fast Food Wars | 1FPS Games</title>
     <meta name="description" content="Fast Food Wars is a bullet-hell shoot'em up rogue-lite where a burger fights to take back the restaurants. Play the demo on Steam, Google Play, or Newgrounds." />
-    <link rel="icon" type="image/png" href="favicon.png" />
+    <link rel="canonical" href="https://d-square-games.github.io/1fpsSite/fast-food-wars.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="1FPS Games" />
+    <meta property="og:title" content="Fast Food Wars | 1FPS Games" />
+    <meta property="og:description" content="Fast Food Wars is a bullet-hell shoot'em up rogue-lite where a burger fights to take back the restaurants. Play the demo on Steam, Google Play, or Newgrounds." />
+    <meta property="og:url" content="https://d-square-games.github.io/1fpsSite/fast-food-wars.html" />
+    <meta property="og:image" content="https://d-square-games.github.io/1fpsSite/og-ffw.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@1FpsGames0" />
+    <meta name="twitter:title" content="Fast Food Wars | 1FPS Games" />
+    <meta name="twitter:description" content="Fast Food Wars is a bullet-hell shoot'em up rogue-lite where a burger fights to take back the restaurants. Play the demo on Steam, Google Play, or Newgrounds." />
+    <meta name="twitter:image" content="https://d-square-games.github.io/1fpsSite/og-ffw.jpg" />
+    <meta name="theme-color" content="#0b0d10" />
+    <link rel="icon" type="image/png" href="fav-ffw.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800;14..32,900&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="playful.css" />
+    <link rel="stylesheet" href="fx.css" />
+    <link rel="stylesheet" href="store.css" />
+    <link rel="stylesheet" href="ui.css" />
 </head>
 <body class="game-page" style="--c:#fb7185">
 
@@ -22,7 +40,7 @@
                 <span>1FPS <span class="brand-dim">Games</span></span>
             </a>
             <div class="nav-links">
-                <a class="nav-link" href="index.html#games">Games</a>
+                <div class="nav-drop"><a class="nav-link" href="index.html#games">Games <span class="caret" aria-hidden="true">▾</span></a><div class="drop-menu"><a href="nepa-wahala.html" style="--c:#fb923c"><i></i>NEPA Wahala</a><a href="dome.html" style="--c:#22d3ee"><i></i>Dome 3.0</a><a href="fast-food-wars.html" style="--c:#fb7185"><i></i>Fast Food Wars</a><a href="black-ballz.html" style="--c:#a78bfa"><i></i>Black Ballz</a><a class="drop-all" href="index.html#games">See all games →</a></div></div><a class="nav-link nav-watch" href="index.html#watch">Watch</a><a class="nav-link nav-watch nav-devlogs" href="index.html#devlogs">Devlogs</a>
                 <a class="nav-link" href="index.html#studio">Studio</a>
                 <a class="nav-link" href="mailto:dsquaregames0@gmail.com">Contact</a>
             </div>
@@ -30,7 +48,7 @@
     </header>
 
     <!-- ===== GAME HEAD ===== -->
-    <section class="game-head">
+    <section class="game-head" data-bg-trailers="Bq3saqY6ze4">
         <div class="container head-grid">
             <div class="head-info">
                 <div class="head-icon-row">
@@ -47,9 +65,10 @@
             </div>
 
             <div class="head-actions">
-                <a class="btn btn-primary" href="https://store.steampowered.com/app/4211490/Fast_Food_Wars/" target="_blank" rel="noopener">Steam</a>
-                <a class="btn btn-ghost" href="https://play.google.com/store/apps/details?id=org.beast_burger_food_wars" target="_blank" rel="noopener">Google Play</a>
-                <a class="btn btn-ghost" href="https://www.newgrounds.com/portal/view/1039469" target="_blank" rel="noopener">Newgrounds</a>
+                <a class="store-btn store-btn--main" href="https://store.steampowered.com/app/4211490/Fast_Food_Wars/" target="_blank" rel="noopener"><span class="sb-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-9.96 9.1l5.35 2.2a2.8 2.8 0 0 1 1.6-.5h.15l2.38-3.45v-.05a3.75 3.75 0 1 1 3.75 3.75h-.09l-3.4 2.43a2.83 2.83 0 0 1-5.6.6L2.4 14.6A10 10 0 1 0 12 2Zm-3.75 15.1-1.23-.5a2.1 2.1 0 1 0 1.2-2.82l1.27.52a1.55 1.55 0 1 1-1.24 2.8Zm9.5-5.7a2.5 2.5 0 1 0-2.5-2.5 2.5 2.5 0 0 0 2.5 2.5Z"/></svg></span><span class="sb-txt"><small>Available on</small><b>Steam</b></span></a>
+                <a class="store-btn" href="https://play.google.com/store/apps/details?id=org.beast_burger_food_wars" target="_blank" rel="noopener"><span class="sb-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.2 2.4a1.4 1.4 0 0 0-.7 1.2v16.8a1.4 1.4 0 0 0 .7 1.2l9.3-9.6Zm10.7 8.2 2.7-2.8L6 2.1Zm0 2.8L6 21.9l11.6-5.7Zm3.5-4.6-2.6 2.6 2.6 2.7 2.9-1.6a1.3 1.3 0 0 0 0-2.1Z"/></svg></span><span class="sb-txt"><small>Get it on</small><b>Google Play</b></span></a>
+                <a class="store-btn" href="https://www.newgrounds.com/portal/view/1039469" target="_blank" rel="noopener"><span class="sb-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2 3 7v10l9 5 9-5V7Zm0 3.2 5.8 3.2v7.2L12 18.8l-5.8-3.2V8.4Zm-1.8 3.3v7h1.6v-4.1l2.5 4.1h1.5v-7h-1.6v4.1l-2.5-4.1Z"/></svg></span><span class="sb-txt"><small>Play on</small><b>Newgrounds</b></span></a>
+                <button class="share-btn" type="button" data-share><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18 16.1a3 3 0 0 0-2 .8l-7.1-4.2a3.2 3.2 0 0 0 0-1.4L16 7.1A3 3 0 1 0 15 5a3 3 0 0 0 .1.7L8 9.9a3 3 0 1 0 0 4.2l7.2 4.2a2.8 2.8 0 0 0-.1.7 2.9 2.9 0 1 0 2.9-2.9Z"/></svg><span data-share-text>Share</span></button>
             </div>
         </div>
     </section>
@@ -128,14 +147,26 @@
         </div>
     </main>
 
+    <!-- ===== DISCORD ===== -->
+    <section class="discord-band">
+        <div class="container discord-inner reveal">
+            <div>
+                <span class="kicker">Community</span>
+                <h2>Join the Discord</h2>
+                <p>Hang out with the devs, share feedback and get the first look at what we're building. <span class="dc-count" data-discord-count hidden></span></p>
+            </div>
+            <a class="btn btn-primary btn-lg" href="https://discord.gg/WssYAMDsBj" target="_blank" rel="noopener">Join the server</a>
+        </div>
+    </section>
+
     <!-- ===== FOOTER ===== -->
     <footer class="site-footer">
         <div class="footer-inner">
             <p class="copy">© 2026 <a href="index.html">1FPS Games</a> · built with caffeine and chaos.</p>
             <div class="footer-socials">
-                <a href="https://x.com/nobledestus0" target="_blank" rel="noopener">X</a>
-                <a href="https://www.youtube.com/@DSquareGames-f5x" target="_blank" rel="noopener">YouTube</a>
-                <a href="https://discord.gg/82nvSSJtq" target="_blank" rel="noopener">Discord</a>
+                <a href="https://x.com/1FpsGames0" target="_blank" rel="noopener">X</a>
+                <a href="https://www.youtube.com/@1fpsgames0" target="_blank" rel="noopener">YouTube</a>
+                <a href="https://discord.gg/WssYAMDsBj" target="_blank" rel="noopener">Discord</a>
                 <a href="mailto:dsquaregames0@gmail.com">Email</a>
             </div>
         </div>
@@ -148,5 +179,6 @@
     </div>
 
     <script src="script.js"></script>
+    <script src="fx.js" defer></script>
 </body>
 </html>

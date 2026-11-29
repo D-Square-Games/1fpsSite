@@ -5,12 +5,30 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>NEPA Wahala | 1FPS Games</title>
     <meta name="description" content="NEPA don take light. Run Mama T Provisions through the blackout, keep the gen running till closing time, then upgrade your shop and go further. Play free in your browser." />
-    <link rel="icon" type="image/png" href="favicon.png" />
+    <link rel="canonical" href="https://d-square-games.github.io/1fpsSite/nepa-wahala.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="1FPS Games" />
+    <meta property="og:title" content="NEPA Wahala | 1FPS Games" />
+    <meta property="og:description" content="NEPA don take light. Run Mama T Provisions through the blackout, keep the gen running till closing time, then upgrade your shop and go further. Play free in your browser." />
+    <meta property="og:url" content="https://d-square-games.github.io/1fpsSite/nepa-wahala.html" />
+    <meta property="og:image" content="https://d-square-games.github.io/1fpsSite/nepa-wahala/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@1FpsGames0" />
+    <meta name="twitter:title" content="NEPA Wahala | 1FPS Games" />
+    <meta name="twitter:description" content="NEPA don take light. Run Mama T Provisions through the blackout, keep the gen running till closing time, then upgrade your shop and go further. Play free in your browser." />
+    <meta name="twitter:image" content="https://d-square-games.github.io/1fpsSite/nepa-wahala/og.jpg" />
+    <meta name="theme-color" content="#0b0d10" />
+    <link rel="icon" type="image/png" href="fav-nepa.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800;14..32,900&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="playful.css" />
+    <link rel="stylesheet" href="fx.css" />
+    <link rel="stylesheet" href="store.css" />
+    <link rel="stylesheet" href="ui.css" />
 </head>
 <body class="game-page" style="--c:#fb923c">
 
@@ -22,7 +40,7 @@
                 <span>1FPS <span class="brand-dim">Games</span></span>
             </a>
             <div class="nav-links">
-                <a class="nav-link" href="index.html#games">Games</a>
+                <div class="nav-drop"><a class="nav-link" href="index.html#games">Games <span class="caret" aria-hidden="true">▾</span></a><div class="drop-menu"><a href="nepa-wahala.html" style="--c:#fb923c"><i></i>NEPA Wahala</a><a href="dome.html" style="--c:#22d3ee"><i></i>Dome 3.0</a><a href="fast-food-wars.html" style="--c:#fb7185"><i></i>Fast Food Wars</a><a href="black-ballz.html" style="--c:#a78bfa"><i></i>Black Ballz</a><a class="drop-all" href="index.html#games">See all games →</a></div></div><a class="nav-link nav-watch" href="index.html#watch">Watch</a><a class="nav-link nav-watch nav-devlogs" href="index.html#devlogs">Devlogs</a>
                 <a class="nav-link" href="index.html#studio">Studio</a>
                 <a class="nav-link" href="mailto:dsquaregames0@gmail.com">Contact</a>
             </div>
@@ -30,7 +48,7 @@
     </header>
 
     <!-- ===== GAME HEAD ===== -->
-    <section class="game-head">
+    <section class="game-head" data-bg-trailers="ZiWMfXYbk38">
         <div class="container head-grid">
             <div class="head-info">
                 <div class="head-icon-row">
@@ -48,7 +66,8 @@
             </div>
 
             <div class="head-actions">
-                <a class="btn btn-primary" href="nepa-wahala/">Play in browser</a>
+                <a class="store-btn store-btn--main" href="nepa-wahala/"><span class="sb-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2Zm6.9 9h-3a15.7 15.7 0 0 0-1.4-6A8 8 0 0 1 18.9 11ZM12 4c.9 1.2 1.8 3.4 2 7H10c.2-3.6 1.1-5.8 2-7ZM9.5 5a15.7 15.7 0 0 0-1.4 6h-3A8 8 0 0 1 9.5 5ZM5.1 13h3a15.7 15.7 0 0 0 1.4 6A8 8 0 0 1 5.1 13Zm6.9 7c-.9-1.2-1.8-3.4-2-7h4c-.2 3.6-1.1 5.8-2 7Zm2.5-1a15.7 15.7 0 0 0 1.4-6h3a8 8 0 0 1-4.4 6Z"/></svg></span><span class="sb-txt"><small>Play free in</small><b>Your browser</b></span></a>
+                <button class="share-btn" type="button" data-share><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18 16.1a3 3 0 0 0-2 .8l-7.1-4.2a3.2 3.2 0 0 0 0-1.4L16 7.1A3 3 0 1 0 15 5a3 3 0 0 0 .1.7L8 9.9a3 3 0 1 0 0 4.2l7.2 4.2a2.8 2.8 0 0 0-.1.7 2.9 2.9 0 1 0 2.9-2.9Z"/></svg><span data-share-text>Share</span></button>
             </div>
         </div>
     </section>
@@ -57,10 +76,13 @@
     <main class="game-content">
         <div class="container content-col">
 
-            <!-- KEY ART -->
-            <div class="trailer-wrap">
-                <img src="nepa-wahala/og.jpg" alt="Mama T Provisions lit up at night while the street sits in darkness" />
-            </div>
+            <!-- TRAILER -->
+            <section class="reveal">
+                <span class="block-label">▶ Gameplay trailer</span>
+                <div class="trailer-wrap">
+                    <iframe src="https://www.youtube.com/embed/ZiWMfXYbk38" title="NEPA Wahala | Gameplay Trailer" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+            </section>
 
             <!-- ABOUT -->
             <section class="reveal">
@@ -115,19 +137,32 @@
         </div>
     </main>
 
+    <!-- ===== DISCORD ===== -->
+    <section class="discord-band">
+        <div class="container discord-inner reveal">
+            <div>
+                <span class="kicker">Community</span>
+                <h2>Join the Discord</h2>
+                <p>Hang out with the devs, share feedback and get the first look at what we're building. <span class="dc-count" data-discord-count hidden></span></p>
+            </div>
+            <a class="btn btn-primary btn-lg" href="https://discord.gg/WssYAMDsBj" target="_blank" rel="noopener">Join the server</a>
+        </div>
+    </section>
+
     <!-- ===== FOOTER ===== -->
     <footer class="site-footer">
         <div class="footer-inner">
             <p class="copy">© 2026 <a href="index.html">1FPS Games</a> · built with caffeine and chaos.</p>
             <div class="footer-socials">
-                <a href="https://x.com/nobledestus0" target="_blank" rel="noopener">X</a>
-                <a href="https://www.youtube.com/@DSquareGames-f5x" target="_blank" rel="noopener">YouTube</a>
-                <a href="https://discord.gg/82nvSSJtq" target="_blank" rel="noopener">Discord</a>
+                <a href="https://x.com/1FpsGames0" target="_blank" rel="noopener">X</a>
+                <a href="https://www.youtube.com/@1fpsgames0" target="_blank" rel="noopener">YouTube</a>
+                <a href="https://discord.gg/WssYAMDsBj" target="_blank" rel="noopener">Discord</a>
                 <a href="mailto:dsquaregames0@gmail.com">Email</a>
             </div>
         </div>
     </footer>
 
     <script src="script.js"></script>
+    <script src="fx.js" defer></script>
 </body>
 </html>
