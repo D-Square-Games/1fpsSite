@@ -3,6 +3,18 @@
    transparent-then-solid header with a Games dropdown. Loads last.
    ========================================================================== */
 
+/* ----- Studio logo mark in the nav ----- */
+.brand-mark {
+    width: 30px;
+    height: 30px;
+    padding: 0;
+    overflow: hidden;
+    border-radius: 8px;
+    background: #12091c;
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.14), 0 6px 16px -8px rgba(255, 136, 0, 0.6);
+}
+.brand-mark img { width: 100%; height: 100%; display: block; object-fit: cover; }
+
 /* ----- Header sits on top of the hero / page header, solid once you scroll ----- */
 .site-header { transition: background 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease; }
 .site-header.at-top {
@@ -14,6 +26,9 @@
 .hero, .game-head { margin-top: calc(var(--nav-h) * -1); }
 .hero { min-height: clamp(580px, 56.25vw, 100vh); padding-top: calc(var(--nav-h) + 60px); }
 .game-head { min-height: clamp(560px, 56.25vw, 100vh); padding-top: calc(var(--nav-h) + 56px); }
+
+/* kicker and title stack on their own lines even when the title is inline-block */
+.section-head .section-title { display: block; width: fit-content; }
 
 /* ----- Games dropdown ----- */
 .nav-drop { position: relative; }
@@ -57,6 +72,11 @@
 .drop-menu .drop-all:hover { color: var(--accent); }
 @media (max-width: 600px) {
     .drop-menu, .nav-watch, .nav-drop .caret { display: none; }
+    /* keep the phone nav on one line: Games · News · Contact */
+    .nav-link[href$="#studio"] { display: none; }
+    .nav-inner { gap: 8px; }
+    .nav-links { gap: 0; }
+    .footer-socials { flex-wrap: wrap; justify-content: center; }
 }
 
 /* ----- Store buttons ----- */

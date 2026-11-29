@@ -31,11 +31,13 @@
     <link rel="stylesheet" href="fx.css" />
     <link rel="stylesheet" href="store.css" />
     <link rel="stylesheet" href="ui.css" />
-    <script>document.documentElement.classList.add("splash")</script>
+    <link rel="stylesheet" href="news.css" />
+    <script>try{if(!sessionStorage.getItem("splashed")){document.documentElement.classList.add("splash");sessionStorage.setItem("splashed","1")}}catch(e){}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "1FPS Games", "url": "https://d-square-games.github.io/1fpsSite/", "logo": "https://d-square-games.github.io/1fpsSite/logo.png", "sameAs": ["https://x.com/1FpsGames0", "https://www.youtube.com/@1fpsgames0", "https://discord.gg/WssYAMDsBj"]}</script>
 </head>
 <body class="home">
     <div class="splash-overlay" aria-hidden="true">
-        <span class="brand-mark">1</span>
+        <span class="brand-mark"><img src="logo-mark.png" alt="" width="30" height="30" /></span>
         <span class="splash-word">1FPS <i>Games</i></span>
     </div>
 
@@ -44,11 +46,11 @@
     <header class="site-header">
         <nav class="nav-inner" aria-label="Main">
             <a class="brand" href="index.html">
-                <span class="brand-mark">1</span>
+                <span class="brand-mark"><img src="logo-mark.png" alt="" width="30" height="30" /></span>
                 <span>1FPS <span class="brand-dim">Games</span></span>
             </a>
             <div class="nav-links">
-                <div class="nav-drop"><a class="nav-link" href="#games">Games <span class="caret" aria-hidden="true">▾</span></a><div class="drop-menu"><a href="nepa-wahala.html" style="--c:#fb923c"><i></i>NEPA Wahala</a><a href="dome.html" style="--c:#22d3ee"><i></i>Dome 3.0</a><a href="fast-food-wars.html" style="--c:#fb7185"><i></i>Fast Food Wars</a><a href="black-ballz.html" style="--c:#a78bfa"><i></i>Black Ballz</a><a class="drop-all" href="#games">See all games →</a></div></div><a class="nav-link nav-watch" href="#watch">Watch</a><a class="nav-link nav-watch nav-devlogs" href="#devlogs">Devlogs</a>
+                <div class="nav-drop"><a class="nav-link" href="#games">Games <span class="caret" aria-hidden="true">▾</span></a><div class="drop-menu"><a href="nepa-wahala.html" style="--c:#fb923c"><i></i>NEPA Wahala</a><a href="dome.html" style="--c:#22d3ee"><i></i>Dome 3.0</a><a href="fast-food-wars.html" style="--c:#fb7185"><i></i>Fast Food Wars</a><a href="black-ballz.html" style="--c:#a78bfa"><i></i>Black Ballz</a><a class="drop-all" href="#games">See all games →</a></div></div><a class="nav-link" href="news.html">News</a><a class="nav-link nav-watch" href="#watch">Watch</a><a class="nav-link nav-watch nav-devlogs" href="#devlogs">Devlogs</a>
                 <a class="nav-link" href="#studio">Studio</a>
                 <a class="nav-link" href="mailto:dsquaregames0@gmail.com">Contact</a>
                 <a class="btn btn-ghost btn-sm" href="https://play.google.com/store/apps/dev?id=5978014561218799099" target="_blank" rel="noopener">Google Play</a>
@@ -220,6 +222,19 @@
         </div>
     </section>
 
+    <!-- ===== NEWS ===== -->
+    <section class="section" id="news" hidden>
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="kicker">News</span>
+                <h2 class="section-title">Latest news</h2>
+                <p class="section-sub">Announcements, updates and what we are working on.</p>
+            </div>
+            <div class="news-strip" data-news-strip></div>
+            <div class="devlog-more reveal"><a class="btn btn-ghost" href="news.html">All news →</a></div>
+        </div>
+    </section>
+
     <!-- ===== DEVLOGS ===== -->
     <section class="section devlogs" id="devlogs">
         <div class="container">
@@ -256,6 +271,7 @@
                 <li><a href="https://www.youtube.com/@1fpsgames0" target="_blank" rel="noopener">YouTube <span class="dim">@1fpsgames0</span> <span class="go">↗</span></a></li>
                 <li><a href="https://discord.gg/WssYAMDsBj" target="_blank" rel="noopener">Discord <span class="dim">Community server</span> <span class="go">↗</span></a></li>
                 <li><a href="mailto:dsquaregames0@gmail.com">Email <span class="dim">dsquaregames0@gmail.com</span> <span class="go">↗</span></a></li>
+                <li><a href="feed.xml">News feed (RSS) <span class="dim">Follow in any reader</span> <span class="go">↗</span></a></li>
             </ul>
         </div>
     </section>
@@ -281,6 +297,8 @@
                 <a href="https://www.youtube.com/@1fpsgames0" target="_blank" rel="noopener">YouTube</a>
                 <a href="https://discord.gg/WssYAMDsBj" target="_blank" rel="noopener">Discord</a>
                 <a href="mailto:dsquaregames0@gmail.com">Email</a>
+                <a href="press.html">Press</a>
+                <a href="feed.xml">RSS</a>
             </div>
         </div>
     </footer>
@@ -289,7 +307,9 @@
         <button class="vm-close" type="button" aria-label="Close video">&times;</button>
         <div class="vm-frame"></div>
     </div>
+    <script src="site-config.js"></script>
     <script src="script.js"></script>
     <script src="fx.js" defer></script>
+    <script src="news.js" defer></script>
 </body>
 </html>

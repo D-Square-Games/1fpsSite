@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>News publisher | 1FPS Games</title>
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#0b0d10" />
+    <link rel="icon" type="image/png" href="favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800;14..32,900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="news.css" />
+    <link rel="stylesheet" href="admin.css" />
+</head>
+<body class="admin">
+
+    <header class="admin-bar">
+        <a class="brand" href="index.html"><span class="brand-mark"><img src="logo-mark.png" alt="" width="30" height="30" /></span><span>1FPS <span class="brand-dim">Publisher</span></span></a>
+        <div class="bar-right">
+            <span class="conn" id="conn" hidden></span>
+            <a class="btn btn-ghost btn-sm" href="news.html" target="_blank" rel="noopener">View News page</a>
+            <button class="btn btn-ghost btn-sm" id="disconnect" type="button" hidden>Disconnect</button>
+        </div>
+    </header>
+
+    <main class="admin-wrap">
+
+        <!-- ===== Connect ===== -->
+        <section class="card setup" id="setup">
+            <h1>Connect to GitHub</h1>
+            <p class="muted">This page publishes news by saving files to your website's GitHub repo. It needs a GitHub access token that you create once. It stays in this browser and is only ever sent to GitHub.</p>
+
+            <div class="field-row">
+                <label>Repository<input id="repo" type="text" placeholder="owner/name" autocomplete="off" /></label>
+                <label>Branch<input id="branch" type="text" placeholder="main" autocomplete="off" /></label>
+            </div>
+            <label>Access token<input id="token" type="password" placeholder="github_pat_..." autocomplete="off" /></label>
+            <label class="check"><input id="remember" type="checkbox" /> Remember me on this device (only tick this on your own computer)</label>
+            <div class="actions">
+                <button class="btn btn-primary" id="connect" type="button">Connect</button>
+                <span class="status" id="setupStatus" role="status"></span>
+            </div>
+
+            <details class="howto">
+                <summary>How do I get a token? (2 minutes)</summary>
+                <ol>
+                    <li>On GitHub open <b>Settings → Developer settings → Personal access tokens → Fine-grained tokens</b> and press <b>Generate new token</b>.</li>
+                    <li>Give it any name, set an expiry (for example 1 year).</li>
+                    <li><b>Repository access:</b> choose <b>Only select repositories</b> and pick the website repo.</li>
+                    <li><b>Permissions → Repository permissions → Contents:</b> set to <b>Read and write</b>.</li>
+                    <li>Press <b>Generate token</b>, copy it and paste it above.</li>
+                </ol>
+                <p class="muted">The token only works for that one repo. You can revoke it from the same GitHub page at any time.</p>
+            </details>
+        </section>
+
+        <!-- ===== App ===== -->
+        <section id="app" hidden>
+            <div class="admin-grid">
+
+                <aside class="card posts-panel">
+                    <button class="btn btn-primary" id="newPost" type="button">+ New post</button>
+                    <h2>Published posts</h2>
+                    <ul id="postList" class="post-list"></ul>
+                    <p class="muted small" id="noPosts" hidden>Nothing published yet.</p>
+                </aside>
+
+                <div class="card editor">
+                    <div class="field-row three">
+                        <label class="grow">Title<input id="title" type="text" maxlength="140" placeholder="What's the news?" /></label>
+                        <label>Type
+                            <select id="tag">
+                                <option>Announcement</option>
+                                <option>Devlog</option>
+                                <option>Update</option>
+                                <option>Event</option>
+                            </select>
+                        </label>
+                        <label>Date <small>(blank = now)</small><input id="date" type="datetime-local" /></label>
+                    </div>
+
+                    <div class="field-row">
+                        <div class="cover-box">
+                            <span class="lbl">Cover image <small>(optional, 16:9 works best)</small></span>
+                            <div class="cover-ctrl">
+                                <div class="cover-prev" id="coverPrev"><span>No cover</span></div>
+                                <div class="cover-btns">
+                                    <button class="btn btn-ghost btn-sm" id="coverBtn" type="button">Choose image</button>
+                                    <button class="btn btn-ghost btn-sm" id="coverClear" type="button" hidden>Remove</button>
+                                </div>
+                            </div>
+                            <input id="coverFile" type="file" accept="image/*" hidden />
+                        </div>
+                        <div class="grow">
+                            <label>Short summary <small>(shown on the news list; blank = automatic)</small><textarea id="summary" rows="3" maxlength="300"></textarea></label>
+                            <label class="check"><input id="pinned" type="checkbox" /> Pin to the top of the News page</label>
+                        </div>
+                    </div>
+
+                    <div class="toolbar" role="toolbar" aria-label="Formatting">
+                        <button type="button" data-fmt="bold" title="Bold"><b>B</b></button>
+                        <button type="button" data-fmt="italic" title="Italic"><i>I</i></button>
+                        <button type="button" data-fmt="h2" title="Heading">H</button>
+                        <button type="button" data-fmt="link" title="Link">Link</button>
+                        <button type="button" data-fmt="ul" title="Bullet list">• List</button>
+                        <button type="button" data-fmt="quote" title="Quote">“ Quote</button>
+                        <button type="button" data-fmt="image" title="Insert image">Image</button>
+                        <button type="button" data-fmt="video" title="Embed a YouTube video">YouTube</button>
+                        <input id="imgFile" type="file" accept="image/*" hidden />
+                    </div>
+                    <div class="split">
+                        <label class="pane"><span class="lbl">Write</span><textarea id="body" placeholder="Write your post here. Use the buttons above for headings, links, images and videos."></textarea></label>
+                        <div class="pane"><span class="lbl">Preview</span><div id="preview" class="md-body"></div></div>
+                    </div>
+
+                    <div class="actions">
+                        <button class="btn btn-primary btn-lg" id="publish" type="button">Publish</button>
+                        <button class="btn btn-ghost" id="delete" type="button" hidden>Delete post</button>
+                        <span class="status" id="status" role="status"></span>
+                    </div>
+                    <p class="muted small">Publishing saves your post to GitHub. The website updates by itself and usually shows it within a minute or two.</p>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <script src="site-config.js"></script>
+    <script src="md.js"></script>
+    <script src="admin.js"></script>
+</body>
+</html>

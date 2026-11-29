@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>News | 1FPS Games</title>
+    <meta name="description" content="Announcements, updates and devlogs from 1FPS Games." />
+    <link rel="canonical" href="https://d-square-games.github.io/1fpsSite/news.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="1FPS Games" />
+    <meta property="og:title" content="News | 1FPS Games" />
+    <meta property="og:description" content="Announcements, updates and devlogs from 1FPS Games." />
+    <meta property="og:url" content="https://d-square-games.github.io/1fpsSite/news.html" />
+    <meta property="og:image" content="https://d-square-games.github.io/1fpsSite/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@1FpsGames0" />
+    <meta name="twitter:title" content="News | 1FPS Games" />
+    <meta name="twitter:description" content="Announcements, updates and devlogs from 1FPS Games." />
+    <meta name="twitter:image" content="https://d-square-games.github.io/1fpsSite/og-image.jpg" />
+    <meta name="theme-color" content="#0b0d10" />
+    <link rel="icon" type="image/png" href="favicon.png" />
+    <link rel="alternate" type="application/rss+xml" title="1FPS Games news" href="feed.xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800;14..32,900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="playful.css" />
+    <link rel="stylesheet" href="fx.css" />
+    <link rel="stylesheet" href="store.css" />
+    <link rel="stylesheet" href="ui.css" />
+    <link rel="stylesheet" href="news.css" />
+</head>
+<body class="news-page">
+
+    <!-- ===== NAV ===== -->
+    <header class="site-header">
+        <nav class="nav-inner" aria-label="Main">
+            <a class="brand" href="index.html">
+                <span class="brand-mark"><img src="logo-mark.png" alt="" width="30" height="30" /></span>
+                <span>1FPS <span class="brand-dim">Games</span></span>
+            </a>
+            <div class="nav-links">
+                <div class="nav-drop"><a class="nav-link" href="index.html#games">Games <span class="caret" aria-hidden="true">▾</span></a><div class="drop-menu"><a href="nepa-wahala.html" style="--c:#fb923c"><i></i>NEPA Wahala</a><a href="dome.html" style="--c:#22d3ee"><i></i>Dome 3.0</a><a href="fast-food-wars.html" style="--c:#fb7185"><i></i>Fast Food Wars</a><a href="black-ballz.html" style="--c:#a78bfa"><i></i>Black Ballz</a><a class="drop-all" href="index.html#games">See all games →</a></div></div><a class="nav-link" href="news.html">News</a><a class="nav-link nav-watch" href="index.html#watch">Watch</a><a class="nav-link nav-watch nav-devlogs" href="index.html#devlogs">Devlogs</a>
+                <a class="nav-link" href="index.html#studio">Studio</a>
+                <a class="nav-link" href="mailto:dsquaregames0@gmail.com">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="page-head">
+        <div class="container">
+            <span class="kicker">News</span>
+            <h1>News &amp; announcements</h1>
+            <p>Updates, announcements and devlogs from the studio. Newest first.</p>
+        </div>
+    </section>
+
+    <main class="page-body">
+        <div class="container">
+            <div class="news-filters" data-news-filters></div>
+            <div data-news-list></div>
+            <div class="follow-row">
+                <span>Follow along:</span>
+                <a class="btn btn-ghost btn-sm" href="feed.xml">RSS feed</a>
+                <a class="btn btn-ghost btn-sm" href="https://www.youtube.com/@1fpsgames0" target="_blank" rel="noopener">YouTube</a>
+                <a class="btn btn-ghost btn-sm" href="https://x.com/1FpsGames0" target="_blank" rel="noopener">X</a>
+                <a class="btn btn-ghost btn-sm" href="https://discord.gg/WssYAMDsBj" target="_blank" rel="noopener">Discord</a>
+            </div>
+        </div>
+    </main>
+
+    <!-- ===== DISCORD ===== -->
+    <section class="discord-band">
+        <div class="container discord-inner reveal">
+            <div>
+                <span class="kicker">Community</span>
+                <h2>Join the Discord</h2>
+                <p>Hang out with the devs, share feedback and get the first look at what we're building. <span class="dc-count" data-discord-count hidden></span></p>
+            </div>
+            <a class="btn btn-primary btn-lg" href="https://discord.gg/WssYAMDsBj" target="_blank" rel="noopener">Join the server</a>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p class="copy">© 2026 <a href="index.html">1FPS Games</a> · built with caffeine and chaos.</p>
+            <div class="footer-socials">
+                <a href="https://x.com/1FpsGames0" target="_blank" rel="noopener">X</a>
+                <a href="https://www.youtube.com/@1fpsgames0" target="_blank" rel="noopener">YouTube</a>
+                <a href="https://discord.gg/WssYAMDsBj" target="_blank" rel="noopener">Discord</a>
+                <a href="mailto:dsquaregames0@gmail.com">Email</a>
+                <a href="press.html">Press</a>
+                <a href="feed.xml">RSS</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="site-config.js"></script>
+    <script src="script.js"></script>
+    <script src="fx.js" defer></script>
+    <script src="news.js" defer></script>
+</body>
+</html>
