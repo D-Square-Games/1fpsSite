@@ -1,3 +1,14 @@
 {
-  "posts": []
+  "posts": [
+    {
+      "id": "pizza-boss-intro-cutscene",
+      "title": "Pizza Boss Intro Cutscene",
+      "date": "2026-11-29T23:44:19.460Z",
+      "tag": "Devlog",
+      "cover": "news/img/mx2hd6kf6do-cover.jpg",
+      "summary": "I just finished animating the pizza boss intro cutscene",
+      "body": "I finally finished animating the intro cutscene for the pizza boss. I was first overwhelmed with ideas but I'm happy with the result I ended up with.\n\nUp next is the ice cream boss intro cutscene. Hopefully I wrap these up as soon as possible so we can finally release the game and you guys can play it 😁\n\nYou can watch it here\n{{youtube https://youtu.be/9W0J3ZzEYj4?si=21oW68Z5qbdd5x1x}}",
+      "pinned": false
+    }
+  ]
 }
