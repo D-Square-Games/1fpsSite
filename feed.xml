@@ -2,8 +2,8 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>1FPS Games news</title>
-    <link>https://d-square-games.github.io/1fpsSite/news.html</link>
-    <atom:link href="https://d-square-games.github.io/1fpsSite/feed.xml" rel="self" type="application/rss+xml" />
+    <link>https://1fpsgames.com/news.html</link>
+    <atom:link href="https://1fpsgames.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Announcements, updates and devlogs from 1FPS Games.</description>
     <language>en</language>
   </channel>

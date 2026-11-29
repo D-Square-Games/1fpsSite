@@ -1,7 +1,7 @@
 // ===== Central site settings: edit values here =====
 window.SITE = {
     // Public address of the site (used for share previews, sitemap and RSS made by the News publisher).
-    base: 'https://d-square-games.github.io/1fpsSite/',
+    base: 'https://1fpsgames.com/',
     // GitHub repo + branch the News publisher writes to.
     repo: 'D-Square-Games/1fpsSite',
     branch: 'main',

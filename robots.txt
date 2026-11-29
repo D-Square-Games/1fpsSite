@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /admin.html
 
-Sitemap: https://d-square-games.github.io/1fpsSite/sitemap.xml
+Sitemap: https://1fpsgames.com/sitemap.xml
