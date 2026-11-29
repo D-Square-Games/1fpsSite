@@ -1,0 +1,227 @@
+/* ==========================================================================
+   Bolder + playful layer (loads after style.css)
+   Per-game accent (--c) is set inline on cards and on <body class="game-page">.
+   ========================================================================== */
+:root { --c: var(--accent); }
+html, body { overflow-x: clip; }
+
+body {
+    background:
+        radial-gradient(1200px 600px at 100% -10%, rgba(250, 204, 21, 0.06), transparent 60%),
+        var(--bg);
+}
+/* faint dotted texture */
+body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image: radial-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+    background-size: 28px 28px;
+    mask-image: linear-gradient(180deg, #000 0%, transparent 70%);
+    -webkit-mask-image: linear-gradient(180deg, #000 0%, transparent 70%);
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* ----- Scroll reveal (only active when JS adds .js-reveal) ----- */
+.js-reveal .reveal {
+    opacity: 0;
+    transform: translateY(26px);
+    transition: opacity 0.7s ease, transform 0.7s cubic-bezier(0.2, 0, 0, 1);
+}
+.js-reveal .reveal.in { opacity: 1; transform: none; }
+.js-reveal .game-card.reveal.in:hover { transform: translateY(-8px) rotate(-0.6deg); transition-delay: 0ms; }
+
+/* ----- Header ----- */
+.site-header.scrolled { box-shadow: 0 10px 30px -18px rgba(0, 0, 0, 0.9); }
+.brand-mark {
+    transform: rotate(-6deg);
+    box-shadow: 3px 3px 0 rgba(250, 204, 21, 0.25);
+    transition: transform 0.3s cubic-bezier(0.3, 1.6, 0.5, 1);
+}
+.brand:hover .brand-mark { transform: rotate(8deg) scale(1.12); }
+
+/* ----- Chunky buttons ----- */
+.btn { font-weight: 700; }
+.btn-primary { box-shadow: 0 4px 0 #a98a00, 0 10px 24px -10px rgba(250, 204, 21, 0.5); }
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 0 #a98a00, 0 16px 30px -10px rgba(250, 204, 21, 0.6);
+}
+.btn-primary:active { transform: translateY(3px); box-shadow: 0 1px 0 #a98a00; }
+.btn-ghost:hover { background: rgba(250, 204, 21, 0.08); transform: translateY(-2px); }
+
+/* ----- Hero ----- */
+.hero { position: relative; overflow: hidden; }
+.hero::before, .hero::after {
+    content: '';
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(70px);
+    pointer-events: none;
+    opacity: 0.5;
+    animation: drift 14s ease-in-out infinite alternate;
+}
+.hero::before { width: 380px; height: 380px; background: rgba(34, 211, 238, 0.14); top: -80px; left: 38%; }
+.hero::after { width: 340px; height: 340px; background: rgba(251, 113, 133, 0.12); bottom: -120px; right: 8%; animation-delay: -6s; }
+@keyframes drift {
+    from { transform: translate(0, 0) scale(1); }
+    to { transform: translate(-40px, 30px) scale(1.2); }
+}
+.hero-grid { position: relative; z-index: 1; }
+
+.hero h1 { font-size: clamp(3.2rem, 8vw, 6.4rem); line-height: 0.98; }
+.hero h1 .accent {
+    background: linear-gradient(100deg, #facc15 0%, #fb923c 35%, #fb7185 65%, #facc15 100%);
+    background-size: 220% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: shine 6s linear infinite;
+    display: inline-block;
+}
+@keyframes shine { to { background-position: -220% 0; } }
+
+.hero .kicker {
+    padding: 6px 14px 6px 12px;
+    border: 1px solid rgba(250, 204, 21, 0.3);
+    border-radius: 999px;
+    background: rgba(250, 204, 21, 0.07);
+}
+.kicker::before { animation: pulse 1.8s ease-in-out infinite; }
+@keyframes pulse {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(250, 204, 21, 0.6); }
+    50% { box-shadow: 0 0 0 6px rgba(250, 204, 21, 0); }
+}
+
+.poster { animation: floaty 7s ease-in-out infinite; }
+.poster:nth-child(2) { animation-delay: -3.5s; }
+.poster:nth-child(1) { box-shadow: 0 30px 70px -28px rgba(251, 113, 133, 0.45); }
+.poster:nth-child(2) { box-shadow: 0 30px 70px -28px rgba(34, 211, 238, 0.4); }
+@keyframes floaty {
+    0%, 100% { translate: 0 0; }
+    50% { translate: 0 -9px; }
+}
+.poster:hover { animation-play-state: paused; }
+.poster .status { position: absolute; top: 14px; right: 14px; }
+
+/* ----- Ticker ----- */
+.ticker {
+    overflow: hidden;
+    background: var(--accent);
+    color: #0b0d10;
+    transform: rotate(-1.2deg) scale(1.03);
+    margin: -6px 0 30px;
+    border-block: 2px solid #0b0d10;
+    box-shadow: 0 14px 40px -20px rgba(250, 204, 21, 0.5);
+}
+.ticker-track {
+    display: flex;
+    gap: 28px;
+    width: max-content;
+    padding: 14px 0;
+    font-weight: 900;
+    font-size: 1.15rem;
+    letter-spacing: -0.01em;
+    text-transform: uppercase;
+    animation: scroll 32s linear infinite;
+}
+.ticker-track i { font-style: normal; opacity: 0.55; }
+.ticker:hover .ticker-track { animation-play-state: paused; }
+@keyframes scroll { to { transform: translateX(-50%); } }
+
+/* ----- Section titles ----- */
+.section-title { font-size: clamp(2.2rem, 4.6vw, 3.4rem); }
+.section-head .section-title { position: relative; display: inline-block; z-index: 0; }
+.section-head .section-title::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -2px;
+    height: 10px;
+    background: var(--accent);
+    opacity: 0.8;
+    border-radius: 4px;
+    transform: skewX(-18deg) scaleX(0.55);
+    transform-origin: left;
+    z-index: -1;
+}
+
+/* ----- Game cards: each wears its own color ----- */
+.game-card {
+    position: relative;
+    border-radius: 26px;
+    background:
+        radial-gradient(420px 200px at 50% 0%, color-mix(in srgb, var(--c) 14%, transparent), transparent 70%),
+        var(--panel);
+    border-color: color-mix(in srgb, var(--c) 22%, var(--line));
+}
+.game-card:hover {
+    border-color: var(--c);
+    box-shadow: 0 28px 60px -28px color-mix(in srgb, var(--c) 55%, transparent);
+}
+.game-card .chip {
+    color: var(--c);
+    border-color: color-mix(in srgb, var(--c) 35%, transparent);
+    background: color-mix(in srgb, var(--c) 10%, transparent);
+}
+.game-card:hover .game-link-arrow { color: var(--c); }
+.game-art::after {
+    content: '';
+    position: absolute;
+    inset: auto 0 0 0;
+    height: 45%;
+    background: linear-gradient(0deg, color-mix(in srgb, var(--c) 28%, rgba(0, 0, 0, 0.55)), transparent);
+    pointer-events: none;
+}
+.game-art .status { z-index: 1; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); background: rgba(11, 13, 16, 0.65); }
+.game-body h3 { font-size: 1.6rem; font-weight: 900; letter-spacing: -0.03em; }
+
+/* ----- Studio / socials ----- */
+.social-list a { border-radius: 16px; padding: 16px 20px; }
+.social-list a:hover { box-shadow: 4px 4px 0 rgba(250, 204, 21, 0.35); transform: translate(-2px, -2px); }
+.studio-section .section-title { font-size: clamp(2rem, 4vw, 3rem); }
+
+/* ----- Game pages pick up their accent ----- */
+.game-page .game-head {
+    background:
+        radial-gradient(760px 380px at 18% 0%, color-mix(in srgb, var(--c) 16%, transparent), transparent 65%),
+        radial-gradient(500px 300px at 95% 100%, color-mix(in srgb, var(--c) 8%, transparent), transparent 70%);
+}
+.game-page .game-head h1 {
+    font-size: clamp(2.6rem, 5.6vw, 4.4rem);
+    background: linear-gradient(180deg, #fff 55%, color-mix(in srgb, var(--c) 70%, #fff));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+.game-page .head-icon { box-shadow: 0 14px 34px -14px var(--c); border-color: color-mix(in srgb, var(--c) 50%, var(--line-2)); transform: rotate(-4deg); }
+.game-page .chip { color: var(--c); border-color: color-mix(in srgb, var(--c) 35%, transparent); background: color-mix(in srgb, var(--c) 10%, transparent); }
+.game-page .btn-primary { background: var(--c); box-shadow: 0 4px 0 color-mix(in srgb, var(--c) 55%, #000), 0 10px 24px -10px var(--c); }
+.game-page .btn-primary:hover { background: var(--c); filter: brightness(1.1); box-shadow: 0 6px 0 color-mix(in srgb, var(--c) 55%, #000), 0 16px 30px -10px var(--c); }
+.game-page .btn-primary:active { box-shadow: 0 1px 0 color-mix(in srgb, var(--c) 55%, #000); }
+.game-page .btn-ghost:hover { border-color: var(--c); color: var(--c); background: color-mix(in srgb, var(--c) 8%, transparent); }
+.game-page .highlights li::before { color: var(--c); }
+.game-page .feature:hover { border-color: var(--c); }
+.game-page .feature-glyph { background: color-mix(in srgb, var(--c) 10%, transparent); border-color: color-mix(in srgb, var(--c) 30%, transparent); }
+.game-page .shot-frame:hover { border-color: var(--c); }
+.game-page .quote-stars { color: var(--c); }
+.game-page .trailer-wrap { box-shadow: 0 30px 80px -40px var(--c); }
+.game-page .about-head h2 { font-weight: 900; }
+.game-page ::selection { background: var(--c); }
+
+.brand { white-space: nowrap; }
+@media (max-width: 600px) {
+    .nav-links .btn { display: none; }
+    .nav-link { padding: 8px 8px; }
+}
+
+@media (max-width: 980px) {
+    .poster { animation: none; }
+    .ticker { margin-bottom: 10px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .hero::before, .hero::after, .poster, .ticker-track, .hero h1 .accent, .kicker::before { animation: none; }
+    html { scroll-behavior: auto; }
+}

@@ -10,8 +10,9 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800;14..32,900&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="playful.css" />
 </head>
-<body>
+<body class="home">
 
     <!-- ===== NAV ===== -->
     <header class="site-header">
@@ -60,10 +61,20 @@
         </div>
     </section>
 
+    <!-- ===== TICKER ===== -->
+    <div class="ticker" aria-hidden="true">
+        <div class="ticker-track">
+            <span>NEPA Wahala</span><i>✦</i><span>Dome 3.0</span><i>✦</i><span>Fast Food Wars</span><i>✦</i><span>Black Ballz</span><i>✦</i>
+            <span>NEPA Wahala</span><i>✦</i><span>Dome 3.0</span><i>✦</i><span>Fast Food Wars</span><i>✦</i><span>Black Ballz</span><i>✦</i>
+            <span>NEPA Wahala</span><i>✦</i><span>Dome 3.0</span><i>✦</i><span>Fast Food Wars</span><i>✦</i><span>Black Ballz</span><i>✦</i>
+            <span>NEPA Wahala</span><i>✦</i><span>Dome 3.0</span><i>✦</i><span>Fast Food Wars</span><i>✦</i><span>Black Ballz</span><i>✦</i>
+        </div>
+    </div>
+
     <!-- ===== GAMES ===== -->
     <section class="section" id="games">
         <div class="container">
-            <div class="section-head">
+            <div class="section-head reveal">
                 <span class="kicker">Games</span>
                 <h2 class="section-title">Our games</h2>
                 <p class="section-sub">Chaotic, calm, and confined. Worlds apart, all made the same way: with heart.</p>
@@ -71,7 +82,7 @@
 
             <div class="games-grid">
 
-                <article class="game-card">
+                <article class="game-card reveal" style="--c:#fb923c">
                     <a class="game-art" href="nepa-wahala.html" aria-label="Open NEPA Wahala page">
                         <img src="nepa-wahala/og.jpg" alt="NEPA Wahala artwork" loading="lazy" />
                         <span class="status status-live">Play free</span>
@@ -90,7 +101,7 @@
                     </div>
                 </article>
 
-                <article class="game-card">
+                <article class="game-card reveal" style="--c:#22d3ee">
                     <a class="game-art" href="dome.html" aria-label="Open Dome 3.0 page">
                         <img src="https://play-lh.googleusercontent.com/Hs4qo_8n5eq3QGnIeWMQlFnIlZZpNxOPW6JekaBkRJ8gNXaFBoIoB8lEfd5Da6c6Tf27FTaLjCc8VZmk9-rM1A=w2560-h1440-rw" alt="Dome 3.0 artwork" loading="lazy" />
                         <span class="status status-live">Available</span>
@@ -109,7 +120,7 @@
                     </div>
                 </article>
 
-                <article class="game-card">
+                <article class="game-card reveal" style="--c:#fb7185">
                     <a class="game-art" href="fast-food-wars.html" aria-label="Open Fast Food Wars page">
                         <img src="https://play-lh.googleusercontent.com/sE0UJAMuiENo0U4VsJIFgFgNDq8zUzVj5loF8V1zToACH_VHuvGX9KH2VzwXmLGCQTAPgLp0yP_f92757Vk2bw=w2560-h1440-rw" alt="Fast Food Wars artwork" loading="lazy" />
                         <span class="status status-demo">Demo</span>
@@ -128,7 +139,7 @@
                     </div>
                 </article>
 
-                <article class="game-card">
+                <article class="game-card reveal" style="--c:#a78bfa">
                     <a class="game-art" href="black-ballz.html" aria-label="Open Black Ballz page">
                         <img src="bb-icon.png" alt="Black Ballz artwork" loading="lazy" />
                         <span class="status status-live">Available</span>
@@ -154,7 +165,7 @@
     <!-- ===== STUDIO ===== -->
     <section class="section studio-section" id="studio">
         <div class="container studio-grid">
-            <div class="studio-copy">
+            <div class="studio-copy reveal">
                 <span class="kicker">The studio</span>
                 <h2 class="section-title">One tiny studio,<br />four very different worlds.</h2>
                 <p style="margin-top:18px;">
@@ -167,7 +178,7 @@
                 </p>
             </div>
 
-            <ul class="social-list" aria-label="Find us online">
+            <ul class="social-list reveal" aria-label="Find us online">
                 <li><a href="https://x.com/nobledestus0" target="_blank" rel="noopener">X (Twitter) <span class="dim">@nobledestus0</span> <span class="go">↗</span></a></li>
                 <li><a href="https://www.youtube.com/@DSquareGames-f5x" target="_blank" rel="noopener">YouTube <span class="dim">@DSquareGames-f5x</span> <span class="go">↗</span></a></li>
                 <li><a href="https://discord.gg/82nvSSJtq" target="_blank" rel="noopener">Discord <span class="dim">Community server</span> <span class="go">↗</span></a></li>
@@ -189,5 +200,6 @@
         </div>
     </footer>
 
+    <script src="script.js"></script>
 </body>
 </html>
